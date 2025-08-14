@@ -1,0 +1,157 @@
+/* Color Palette */
+:root {
+    --primary-color: #3B71CA;
+    --secondary-color: #555;
+    --light-bg: #f8f9fa;
+    --white-bg: #fff;
+    --text-color: #212529;
+    --muted-text: #6c757d;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--light-bg);
+    color: var(--text-color);
+}
+
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+/* Navbar */
+.transparent-navbar {
+    background-color: rgba(0, 0, 0, 0.4);
+    transition: background-color 0.3s ease-in-out;
+}
+.navbar-brand {
+    font-size: 1.5rem;
+}
+.nav-link.active {
+    font-weight: bold;
+    color: var(--primary-color) !important;
+}
+.navbar.scrolled {
+    background-color: #fff !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.navbar.scrolled .nav-link, .navbar.scrolled .navbar-brand {
+    color: var(--text-color) !important;
+}
+
+/* Hero Section with Video */
+#hero {
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    background-color: #000;
+}
+#header-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: 0;
+    transform: translate(-50%, -50%);
+    filter: brightness(0.6);
+}
+.content-overlay {
+    position: relative;
+    z-index: 1;
+}
+
+/* Search Section */
+#search-section {
+    margin-top: -50px;
+    position: relative;
+    z-index: 10;
+}
+.search-form {
+    background-color: var(--white-bg);
+}
+
+/* Car Card */
+.car-card {
+    background-color: var(--white-bg);
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.car-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+.car-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.car-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+.car-card .card-body {
+    padding: 1.5rem;
+}
+.car-card .price {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* Featured Offers Section */
+#featured-offers {
+    background-color: var(--primary-color) !important;
+}
+.offer-card {
+    background-color: var(--white-bg);
+    color: var(--text-color);
+    border: none;
+    transition: transform 0.3s ease;
+    position: relative;
+}
+.offer-card:hover {
+    transform: translateY(-5px);
+}
+.offer-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #dc3545; /* Red for discounts */
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.original-price {
+    text-decoration: line-through;
+    color: var(--muted-text);
+}
+.discounted-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #28a745; /* Green for final price */
+}
+
+/* Why Choose Us Section */
+#why-choose-us .icon-circle {
+    width: 70px;
+    height: 70px;
+    background-color: var(--white-bg);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Latest News Section */
+#latest-news .card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    background-color: var(--secondary-color) !important;
+}

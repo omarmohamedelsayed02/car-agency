@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Motors - Your Ultimate Car Destination</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.4.2/mdb.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top transparent-navbar">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold" href="index.html">Elite Motors</a>
+            <button class="navbar-toggler" type="button" data-mdb-toggle="collapse" data-mdb-target="#navbarContent"
+                    aria-controls="navbarContent" aria-expanded="false" aria-s="Toggle navigation">
+                <i class="fas fa-bars text-white"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link text-white active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="cars.html">Cars</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#featured-offers">Offers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#why-choose-us">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#footer">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="hero" class="video-container d-flex justify-content-center align-items-center text-center">
+        <video autoplay muted loop id="header-video">
+            <source src="img/video.bg.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+        <div class="container text-white content-overlay">
+            <h1 class="display-3 fw-bold mb-3">Find Your Dream Car</h1>
+            <p class="lead mb-4">Explore our exclusive collection of new and used vehicles.</p>
+            <a href="#featured-cars" class="btn btn-primary btn-lg rounded-pill px-5">Explore Now</a>
+        </div>
+    </section>
+    <section id="featured-cars" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Featured Vehicles</h2>
+            <div id="car-list" class="row g-4">
+                </div>
+        </div>
+    </section>
+    <section id="featured-offers" class="py-5 bg-primary text-white">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Special Offers</h2>
+            <div id="offer-list" class="row g-4">
+                </div>
+        </div>
+    </section>
+    <section id="used-cars" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Used Cars</h2>
+            <div id="used-car-list" class="row g-4 mb-4">
+                </div>
+            <div class="text-center">
+                <a href="cars.html" class="btn btn-outline-primary btn-lg rounded-pill px-5">View All Used Cars</a>
+            </div>
+        </div>
+    </section>
+    <section id="testimonials" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">What Our Customers Say</h2>
+            <div id="testimonial-list" class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 shadow-sm rounded-3">
+                        <div class="mx-auto my-3" style="width: 100px; height: 100px;">
+                            <img src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(1).webp" class="rounded-circle img-fluid shadow-1-strong" alt="avatar">
+                        </div>
+                        <h5 class="fw-bold">Maria S.</h5>
+                        <p class="text-muted small">Car Buyer</p>
+                        <p>"Finding my dream car was so easy! The website is great and the team was a pleasure to work with. Highly recommended!"</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 shadow-sm rounded-3">
+                        <div class="mx-auto my-3" style="width: 100px; height: 100px;">
+                            <img src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(2).webp" class="rounded-circle img-fluid shadow-1-strong" alt="avatar">
+                        </div>
+                        <h5 class="fw-bold">John D.</h5>
+                        <p class="text-muted small">Car Seller</p>
+                        <p>"The process of selling my car was fast and straightforward. They offered a fair price and handled all the paperwork."</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 shadow-sm rounded-3">
+                        <div class="mx-auto my-3" style="width: 100px; height: 100px;">
+                            <img src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(3).webp" class="rounded-circle img-fluid shadow-1-strong" alt="avatar">
+                        </div>
+                        <h5 class="fw-bold">Emily W.</h5>
+                        <p class="text-muted small">Car Enthusiast</p>
+                        <p>"An amazing selection of high-quality vehicles. I love Browse the new arrivals every week. The best car site out there!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="why-choose-us" class="py-5">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-5">Why Choose Us?</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="p-4 bg-light rounded-3 shadow-sm h-100">
+                        <div class="icon-circle mx-auto mb-3">
+                            <i class="fas fa-handshake fa-2x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold">Transparent Pricing</h5>
+                        <p class="text-muted">No hidden fees, no surprises. We believe in honesty and integrity.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 bg-light rounded-3 shadow-sm h-100">
+                        <div class="icon-circle mx-auto mb-3">
+                            <i class="fas fa-shield-alt fa-2x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold">Quality Guaranteed</h5>
+                        <p class="text-muted">Every car in our inventory undergoes a rigorous inspection process.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 bg-light rounded-3 shadow-sm h-100">
+                        <div class="icon-circle mx-auto mb-3">
+                            <i class="fas fa-users fa-2x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold">Expert Support</h5>
+                        <p class="text-muted">Our team of experts is here to guide you through every step of the process.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="latest-news" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Latest News & Updates</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm rounded-3">
+                        <img src="img/new m3.jpeg" class="card-img-top" alt="News Image 1">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">New BMW M3 Unveiled</h5>
+                            <p class="card-text text-muted">Read about the stunning new features and a powerful engine.</p>
+                            <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm rounded-3">
+                        <img src="img/electric.jpeg" class="card-img-top" alt="News Image 2">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Electric Cars Are the Future</h5>
+                            <p class="card-text text-muted">An in-depth look at the rise of electric vehicles and their impact.</p>
+                            <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm rounded-3">
+                        <img src="img/Top 10 Car Maintenance Tips.jpeg" class="card-img-top" alt="News Image 3">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Top 10 Car Maintenance Tips</h5>
+                            <p class="card-text text-muted">Keep your vehicle running smoothly with our expert maintenance tips.</p>
+                            <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer id="footer" class="bg-dark text-white pt-5 pb-3">
+        <div class="container text-center text-md-start">
+            <div class="row mt-3">
+                <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                    <h6 class="text-uppercase fw-bold">Elite Motors</h6>
+                    <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #7c4dff; height: 2px"/>
+                    <p>
+                        Your trusted partner in finding the perfect vehicle. Explore our wide range of new and used cars.
+                    </p>
+                </div>
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                    <h6 class="text-uppercase fw-bold">Products</h6>
+                    <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #7c4dff; height: 2px"/>
+                    <p><a href="cars.html" class="text-white">New Cars</a></p>
+                    <p><a href="cars.html" class="text-white">Used Cars</a></p>
+                    <p><a href="#featured-offers" class="text-white">Special Offers</a></p>
+                </div>
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                    <h6 class="text-uppercase fw-bold">Useful links</h6>
+                    <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #7c4dff; height: 2px"/>
+                    <p><a href="#why-choose-us" class="text-white">About Us</a></p>
+                    <p><a href="cars.html" class="text-white">Browse All Cars</a></p>
+                    <p><a href="#footer" class="text-white">Contact</a></p>
+                </div>
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                    <h6 class="text-uppercase fw-bold">Contact</h6>
+                    <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #7c4dff; height: 2px"/>
+                    <p><i class="fas fa-home me-3"></i> 123 Car Street, Automaton City, USA</p>
+                    <p><i class="fas fa-envelope me-3"></i> info@elitemotors.com</p>
+                    <p><i class="fas fa-phone me-3"></i> + 01 234 567 88</p>
+                    <p><i class="fas fa-print me-3"></i> + 01 234 567 89</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            <p class="mb-0">© 2025 Elite Motors. All rights reserved.</p>
+        </div>
+    </footer>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.4.2/mdb.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

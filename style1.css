@@ -1,0 +1,10 @@
+/* New Gradient Header for Cars Page */
+#cars-header {
+    height: 50vh;
+    position: relative;
+    background: linear-gradient(135deg, rgba(29, 151, 108, 0.9), rgba(57, 108, 163, 0.9));
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: overlay;
+    padding-top: 5rem;
+}

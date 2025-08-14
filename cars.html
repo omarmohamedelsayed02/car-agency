@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Cars - Elite Motors</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.4.2/mdb.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style1.css">
+    
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top transparent-navbar">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold" href="index.html">Elite Motors</a>
+            <button class="navbar-toggler" type="button" data-mdb-toggle="collapse" data-mdb-target="#navbarContent"
+                    aria-controls="navbarContent" aria-expanded="false" aria-s="Toggle navigation">
+                <i class="fas fa-bars text-white"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white active" href="cars.html">Cars</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="index.html#featured-offers">Offers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="index.html#why-choose-us">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#footer">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="cars-header" class="gradient-header-cars d-flex align-items-center justify-content-center text-center text-white">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-3">Our Full Inventory</h1>
+            <p class="lead mb-4">Find your perfect ride from our extensive collection of vehicles.</p>
+        </div>
+    </section>
+    <section id="search-section" class="py-5 bg-light">
+        <div class="container">
+            <div class="card p-4 shadow-lg rounded-3">
+                <h4 class="mb-4 text-center fw-bold">Find the Perfect Car</h4>
+                <div class="row g-3">
+                    <div class="col-md-2">
+                        <select id="brand-filter" class="form-select">
+                            <option selected>All Brands</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <select id="year-filter" class="form-select">
+                            <option selected>All Years</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <select id="status-filter" class="form-select">
+                            <option selected>All Statuses</option>
+                            <option value="new">New</option>
+                            <option value="used">Used</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <select id="budget-filter" class="form-select">
+                            <option selected>All Budgets</option>
+                            <option value="under50">Under $50,000</option>
+                            <option value="50to100">$50,000 - $100,000</option>
+                            <option value="over100">Over $100,000</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <select id="sort-filter" class="form-select">
+                            <option selected>Sort By...</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                            <option value="year-asc">Year: Newest to Oldest</option>
+                            <option value="year-desc">Year: Oldest to Newest</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <a href="index.html" class="btn btn-secondary w-100 rounded-pill">Back to Home</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="all-cars-section" class="py-5">
+        <div class="container">
+            <div id="all-cars-list" class="row g-4">
+                </div>
+            <nav aria-label="Page navigation" class="mt-5">
+                <ul class="pagination justify-content-center" id="pagination-controls">
+                    </ul>
+            </nav>
+            </div>
+    </section>
+    <footer id="footer" class="bg-dark text-white pt-5 pb-3">
+        <div class="container text-center text-md-start">
+            <div class="row mt-3">
+                <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                    <h6 class="text-uppercase fw-bold">Elite Motors</h6>
+                    <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #7c4dff; height: 2px"/>
+                    <p>
+                        Your trusted partner in finding the perfect vehicle. Explore our wide range of new and used cars.
+                    </p>
+                </div>
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                    <h6 class="text-uppercase fw-bold">Products</h6>
+                    <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #7c4dff; height: 2px"/>
+                    <p><a href="cars.html" class="text-white">New Cars</a></p>
+                    <p><a href="cars.html" class="text-white">Used Cars</a></p>
+                    <p><a href="index.html#featured-offers" class="text-white">Special Offers</a></p>
+                </div>
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                    <h6 class="text-uppercase fw-bold">Useful links</h6>
+                    <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #7c4dff; height: 2px"/>
+                    <p><a href="index.html#why-choose-us" class="text-white">About Us</a></p>
+                    <p><a href="cars.html" class="text-white">Browse All Cars</a></p>
+                    <p><a href="#footer" class="text-white">Contact</a></p>
+                </div>
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                    <h6 class="text-uppercase fw-bold">Contact</h6>
+                    <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #7c4dff; height: 2px"/>
+                    <p><i class="fas fa-home me-3"></i> 123 Car Street, Automaton City, USA</p>
+                    <p><i class="fas fa-envelope me-3"></i> info@elitemotors.com</p>
+                    <p><i class="fas fa-phone me-3"></i> + 01 234 567 88</p>
+                    <p><i class="fas fa-print me-3"></i> + 01 234 567 89</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            <p class="mb-0">© 2025 Elite Motors. All rights reserved.</p>
+        </div>
+    </footer>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.4.2/mdb.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
